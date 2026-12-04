@@ -24,7 +24,7 @@
       font-size: 15px;
     }
     .wrap {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -64,6 +64,7 @@
       padding: 10px 12px;
       text-align: left;
       vertical-align: top;
+      word-break: break-word;
     }
     th { background: #1e232d; color: var(--accent); }
     a { color: var(--accent); }
@@ -88,7 +89,7 @@
   <main class="wrap">
     <h1>《符文阵线》隐私政策</h1>
     <div class="meta">
-      更新日期：2026 年 12 月 2 日 &nbsp;|&nbsp; 生效日期：2026 年 12 月 2 日<br />
+      更新日期：2026 年 12 月 4 日 &nbsp;|&nbsp; 生效日期：2026 年 12 月 4 日<br />
       适用产品：《符文阵线》（Android 端，包名：<code>game.taptap.runescript</code>）<br />
       开发者：ZeroError 独立游戏开发团队（个人开发者运营） &nbsp;|&nbsp; 联系邮箱：<a href="mailto:1668118834@qq.com">1668118834@qq.com</a>
     </div>
@@ -98,13 +99,14 @@
     </div>
 
     <h2>一、我们如何收集和使用您的个人信息</h2>
-    <p>遵循“最小必要”原则，本游戏在您同意本隐私政策后，仅出于国家法定实名防沉迷合规、账号登录、云存档同步、排行榜展示及版本更新检查之必要目的，通过合法接入的 TapTap 官方服务处理以下信息：</p>
+    <p>遵循“合法、正当、必要”原则，本游戏仅在您明确点击同意本隐私政策之后，出于国家法定实名防沉迷合规、账号登录、云存档同步、排行榜展示、版本更新检查及保障设备兼容与服务稳定之必要目的，通过合法接入的 TapTap 官方服务（TapSDK）收集和使用以下个人信息：</p>
     <ul>
-      <li><strong>TapTap 账号登录与公开资料</strong>：为完成测试资格校验、账号关联与国家新闻出版署要求的实名防沉迷接入，我们需要通过 TapTap 账号登录获取您的平台唯一标识（OpenID / UnionID）及经您授权的基础公开资料（TapTap 昵称与头像，<code>public_profile</code>），用于云存档绑定及全服排行榜展示。</li>
+      <li><strong>设备基础与标识信息（含 AndroidID）</strong>：在您同意本隐私政策后，为确保不同 Android 设备的系统兼容性、定位排查服务故障以及保障账号登录与合规校验安全，本游戏集成的 <strong>TapSDK</strong> 会在初始化、冷启动、用户发起授权或调用对应核心服务时，收集您的 <strong>AndroidID（Android ID）、系统版本、设备型号、设备 CPU 信息、设备内存信息、网络类型与网络状态信息</strong>；在唤起 TapTap 登录或检查版本更新时，还会获取<strong>设备指定应用信息（仅用于检测当前设备是否已安装 TapTap 客户端，不读取其他无关应用列表）</strong>。</li>
+      <li><strong>TapTap 账号登录与公开资料</strong>：为完成测试资格校验、账号关联与国家新闻出版署要求的实名防沉迷接入，我们需要通过 TapTap 账号登录获取您的平台唯一标识（OpenID / UnionID）及经您授权的基础公开资料（TapTap 昵称与头像，<code>public_profile</code>），用于云存档绑定及排行榜展示。</li>
       <li><strong>实名认证与未成年人防沉迷</strong>：依据《国家新闻出版署关于防止未成年人沉迷网络游戏的通知》等相关规定，游戏将调用 TapTap 官方合规认证（防沉迷）服务校验您的实名认证状态及年龄段结果，用于判断可游玩时段与时长限制。<strong>本游戏开发者不直接采集、不存储您的真实姓名与身份证号码</strong>，相关实名核验由 TapTap 官方合规系统及国家实名认证系统完成。</li>
       <li><strong>游戏进度存储与云存档同步</strong>：您的章节推进、局内断点、局外养成（城防铭盘、图鉴、成就、英雄养成）及设置偏好会保存在您的本机设备本地存储空间内；在您完成 TapTap 账号登录后，游戏会通过 TapTap 官方云存档服务将您的游戏进度同步至 TapTap 云端，以便在重装或更换设备时恢复进度。我们不会读取或上传您设备中的其他个人文件。</li>
-      <li><strong>全服排行榜服务</strong>：在您完成 TapTap 账号登录并解锁排行榜功能后，游戏会将您在当前赛季的合法守城进度与对局战绩分数上报至 TapTap 官方排行榜服务，并在排行榜内展示您授权的 TapTap 公开昵称与头像。</li>
-      <li><strong>版本更新检查</strong>：为保障测试期间及时修复问题，游戏在联网启动时会调用 TapTap 官方更新检查接口，判断当前版本是否需要更新。</li>
+      <li><strong>全服与好友排行榜服务</strong>：在您完成 TapTap 账号登录并解锁排行榜功能后，游戏会将您在当前赛季的合法守城进度与对局战绩分数上报至 TapTap 官方排行榜服务，并在排行榜内展示您授权的 TapTap 公开昵称与头像；当您主动切换至“好友榜”时，会按需向您申请 TapTap 好友关系授权（<code>user_friends</code>），您可自由选择拒绝，拒绝后不影响单机游玩及全服排行榜功能。</li>
+      <li><strong>版本更新检查</strong>：为保障测试期间及时修复问题，游戏在您同意本隐私政策并完成初始化后，会调用 TapTap 官方更新唤起服务判断当前版本是否需要更新。</li>
     </ul>
 
     <h2>二、设备权限调用说明</h2>
@@ -113,19 +115,19 @@
       <thead>
         <tr>
           <th>权限名称</th>
-          <th>用途说明</th>
+          <th>用途说明与调用时机</th>
           <th>是否必需</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>访问网络（<code>INTERNET</code>）</td>
-          <td>用于 TapTap 账号登录、实名防沉迷合规校验、云存档同步、全服排行榜与版本更新检查</td>
+          <td>用于您同意本隐私政策后执行 TapTap 账号登录、实名防沉迷合规校验、云存档同步、排行榜与版本更新检查</td>
           <td>是（不开启将无法完成法定防沉迷校验与平台服务）</td>
         </tr>
         <tr>
           <td>查看网络状态（<code>ACCESS_NETWORK_STATE</code>）</td>
-          <td>用于检测当前设备是否联网，以便在断网或弱网时给出友好提示</td>
+          <td>用于您同意本隐私政策后检测当前网络连接状态（Wi-Fi 或移动数据是否可用），以便在断网或弱网时给出友好提示</td>
           <td>是</td>
         </tr>
         <tr>
@@ -135,40 +137,40 @@
         </tr>
         <tr>
           <td>请求安装应用包（<code>REQUEST_INSTALL_PACKAGES</code>）</td>
-          <td>由 TapSDK 官方更新模块声明，仅在检测到新版本且您主动选择应用内更新时拉起系统安装确认页；本游戏绝不会在后台静默下载或安装任何应用</td>
+          <td>由 TapSDK 官方更新唤起模块声明，仅在检测到新版本且您主动选择应用内更新时拉起系统安装确认页；本游戏绝不会在后台静默下载或安装任何应用</td>
           <td>否（仅您主动点击更新时由系统弹窗确认）</td>
         </tr>
       </tbody>
     </table>
 
-    <h2>三、第三方 SDK 接入清单</h2>
-    <p>为实现法定实名防沉迷、平台登录、云存档、排行榜及更新检查功能，本游戏集成了以下第三方 SDK。第三方 SDK 仅在您点击同意本隐私政策后才会初始化：</p>
+    <h2>三、第三方 SDK 接入与共享收集使用清单</h2>
+    <p>为实现法定实名防沉迷、平台登录、云存档、排行榜及更新检查功能，本游戏集成了以下第三方 SDK。本游戏严格执行延迟初始化机制，<strong>第三方 SDK 仅在您明确点击同意本隐私政策后才会初始化并按如下声明的范围处理信息</strong>，绝不超出以下规则范围：</p>
     <table>
       <thead>
         <tr>
-          <th>SDK 名称</th>
-          <th>运营主体</th>
-          <th>使用目的</th>
-          <th>收集信息类型</th>
-          <th>隐私政策链接</th>
+          <th style="width: 17%;">SDK 名称</th>
+          <th style="width: 14%;">运营主体</th>
+          <th style="width: 22%;">使用目的与场景</th>
+          <th style="width: 31%;">收集个人信息类型、方式及权限</th>
+          <th style="width: 16%;">隐私政策链接</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td>TapSDK（Core / Login / Compliance / CloudSave / Leaderboard / Update）</td>
+          <td><strong>TapSDK</strong><br />（含 Core 核心、Login 登录、Compliance 合规认证、CloudSave 云存档、Leaderboard 排行榜、Update 更新唤起模块）</td>
           <td>易玩（上海）网络科技有限公司</td>
-          <td>TapTap 账号授权登录、国家实名认证与未成年人防沉迷校验、游戏云存档同步、全服排行榜成绩上报与展示、游戏版本更新检查</td>
-          <td>TapTap 账号标识（OpenID / UnionID）、经授权的公开头像与昵称、游戏云存档进度数据、排行榜对局战绩分数、网络状态信息、基础设备型号/系统版本信息、实名防沉迷校验结果（具体以 TapTap 官方隐私政策为准）</td>
-          <td><a href="https://developer.taptap.cn/docs/sdk/privacy-policy/" target="_blank" rel="noopener">TapSDK 隐私政策</a></td>
+          <td>1. TapTap 账号授权登录<br />2. 国家实名认证与未成年人防沉迷合规校验<br />3. 游戏云存档跨设备同步<br />4. 全服与好友排行榜战绩上报展示<br />5. 游戏版本更新检查与唤起更新<br />6. 确保设备系统兼容、排查定位服务故障</td>
+          <td><strong>收集的个人信息</strong>：<strong>AndroidID（Android ID）</strong>、系统版本、设备型号、设备 CPU 信息、设备内存信息、网络类型、网络状态信息、设备指定应用信息（获取当前已安装的 TapTap 客户端信息）；经您授权的 TapTap 账号标识（OpenID / UnionID）、公开头像与昵称（<code>public_profile</code>）、按需授权的好友关系（<code>user_friends</code>）、实名认证及防沉迷校验结果、游戏云存档进度数据、排行榜对局战绩分数。<br /><strong>收集方式与频次</strong>：仅在您点击同意本隐私政策后初始化，在初始化、冷启动、发起授权或触发对应服务时按最小必要频次获取。<br /><strong>涉及权限</strong>：访问网络（<code>INTERNET</code>）、查看网络状态（<code>ACCESS_NETWORK_STATE</code>）、请求安装应用包（<code>REQUEST_INSTALL_PACKAGES</code>）。</td>
+          <td><a href="https://developer.taptap.cn/docs/sdk/start/agreement/" target="_blank" rel="noopener">《TapSDK 隐私政策》</a><br /><span style="font-size:12px;color:#9aa3b2;">https://developer.taptap.cn/docs/sdk/start/agreement/</span></td>
         </tr>
       </tbody>
     </table>
-    <p>本游戏测试版本目前<strong>未接入任何第三方广告 SDK 或支付/内购 SDK</strong>。若未来版本发生变更，我们将在更新前重新向您告知并征得您的明示同意。</p>
+    <p>说明：上述 TapSDK 所含基础支撑子模块均由易玩（上海）网络科技有限公司统一提供并遵循同一《TapSDK 隐私政策》。本游戏测试版本目前<strong>未接入任何第三方广告 SDK、统计营销 SDK 或支付/内购 SDK</strong>。若未来版本发生变更，我们将在更新前重新向您告知并征得您的明示同意。</p>
 
     <h2>四、我们如何共享、转让、公开披露及存储您的信息</h2>
     <ul>
       <li>我们不会向任何与游戏法定合规及上述核心服务无关的第三方出售、出租或共享您的个人信息。</li>
-      <li>除您在全服排行榜场景下依法公开展示的 TapTap 授权昵称、头像及对局战绩外，我们不会公开披露您的其他信息。</li>
+      <li>除您在全服或好友排行榜场景下依法公开展示的 TapTap 授权昵称、头像及对局战绩外，我们不会公开披露您的其他信息。</li>
       <li>本地游戏存档保存在您的设备上，删除游戏或清除应用数据即可直接移除本地存档；同步至 TapTap 云存档及排行榜的数据由易玩（上海）网络科技有限公司依照其隐私政策在中华人民共和国境内依法存储与保护。</li>
     </ul>
 
